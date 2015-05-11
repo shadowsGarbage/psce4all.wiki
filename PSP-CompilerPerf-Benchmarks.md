@@ -1,33 +1,33 @@
 A version of compilerPerf demo that just excludes VFPU tests was made so I can make some benchmarks and compare the results (all done on the same machine).
 
-# PSPE4ALL (interpreter-like dynarec) benchmark: #
+# PSPE4ALL (interpreter-like dynarec, version f2e985f) benchmark: #
 ```
-Empty loop               :    86 ms ( 1058%) @ 222 MHz
-Empty loop               :    88 ms ( 1034%) @ 222 MHz
-Empty loop               :    86 ms ( 1058%) @ 222 MHz
-Simple loop              :   112 ms ( 1015%) @ 222 MHz
-read32                   :    63 ms ( 1927%) @ 222 MHz
-read16                   :    62 ms ( 1650%) @ 222 MHz
-read8                    :    74 ms ( 1520%) @ 222 MHz
+Empty loop               :    84 ms ( 1083%) @ 222 MHz
+Empty loop               :    83 ms ( 1096%) @ 222 MHz
+Empty loop               :    82 ms ( 1110%) @ 222 MHz
+Simple loop              :   106 ms ( 1073%) @ 222 MHz
+read32                   :    61 ms ( 1990%) @ 222 MHz
+read16                   :    61 ms ( 1677%) @ 222 MHz
+read8                    :    71 ms ( 1585%) @ 222 MHz
 write32                  :    65 ms ( 1888%) @ 222 MHz
-write16                  :    63 ms ( 1527%) @ 222 MHz
+write16                  :    62 ms ( 1552%) @ 222 MHz
 write8                   :    77 ms ( 1308%) @ 222 MHz
-Function call no params  :    98 ms ( 1088%) @ 222 MHz
-Function call with params:    63 ms ( 2165%) @ 222 MHz
-FPU add.s                :    78 ms (  874%) @ 222 MHz
-FPU mul.s                :    94 ms (  726%) @ 222 MHz
-LWC1                     :    69 ms ( 1759%) @ 222 MHz
-SWC1                     :    46 ms ( 2667%) @ 222 MHz
-memcpy (native)          :    59 ms ( 1468%) @ 222 MHz
+Function call no params  :    91 ms ( 1171%) @ 222 MHz
+Function call with params:    61 ms ( 2236%) @ 222 MHz
+FPU add.s                :    74 ms (  922%) @ 222 MHz
+FPU mul.s                :    93 ms (  733%) @ 222 MHz
+LWC1                     :    66 ms ( 1839%) @ 222 MHz
+SWC1                     :    45 ms ( 2727%) @ 222 MHz
+memcpy (native)          :    57 ms ( 1519%) @ 222 MHz
 memset (native)          :    31 ms ( 3458%) @ 222 MHz
-strcpy (native)          :    65 ms ( 2092%) @ 222 MHz
-memcpy (non-native)      :    61 ms ( 1298%) @ 222 MHz
-memset (non-native)      :    50 ms ( 1540%) @ 222 MHz
-strcpy (non-native)      :    56 ms ( 1643%) @ 222 MHz
+strcpy (native)          :    73 ms ( 1863%) @ 222 MHz
+memcpy (non-native)      :    58 ms ( 1366%) @ 222 MHz
+memset (non-native)      :    47 ms ( 1638%) @ 222 MHz
+strcpy (non-native)      :    54 ms ( 1704%) @ 222 MHz
 syscall, fast, no params :     2 ms ( 8150%) @ 222 MHz
 syscall, fast, one param :     3 ms ( 8100%) @ 222 MHz
-jalr                     :     9 ms ( 2522%) @ 222 MHz
-Overall performance index:  1560 ms ( 1479%) @ 222 MHz
+jalr                     :     8 ms ( 2838%) @ 222 MHz
+Overall performance index:  1515 ms ( 1523%) @ 222 MHz
 ```
 
 # JPCSP (64-bit, version bd345a4) benchmark: #
