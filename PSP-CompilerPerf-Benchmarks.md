@@ -92,33 +92,30 @@ Overall performance index: 12521 ms (  184%) @ 222 MHz
 
 # JSPSPEMU (version unknown, 2015-05-05 08:58) benchmark: #
 ```
+Empty loop                :   90 ms ( 1011%) @ 222 MHz
+Empty loop                :   88 ms ( 1034%) @ 222 MHz
 Empty loop                :   85 ms ( 1071%) @ 222 MHz
-Simple loop               :  100 ms ( 1137%) @ 222 MHz
-read32                    :   61 ms ( 1990%) @ 222 MHz
-read16                    :   61 ms ( 1677%) @ 222 MHz
-read8                     :   73 ms ( 1541%) @ 222 MHz
-write32                   :   61 ms ( 2011%) @ 222 MHz
-write16                   :   63 ms ( 1527%) @ 222 MHz
-write8                    :   75 ms ( 1343%) @ 222 MHz
-Function call no params   :  431 ms (  247%) @ 222 MHz
-Function call with params :  292 ms (  467%) @ 222 MHz
-FPU add.s                 :  131 ms (  521%) @ 222 MHz
-FPU mul.s                 :  143 ms (  477%) @ 222 MHz
-VFPU vadd.s               :  151 ms (  542%) @ 222 MHz
-VFPU vadd.p               :  183 ms (  448%) @ 222 MHz
-VFPU vadd.t               :  222 ms (  369%) @ 222 MHz
-VFPU vadd.q               :  262 ms (  313%) @ 222 MHz
-VFPU vadd.q sequence      :  433 ms (  158%) @ 222 MHz
-LWC1                      :  114 ms ( 1065%) @ 222 MHz
-SWC1                      :   58 ms ( 2116%) @ 222 MHz
-memcpy (native)           :   88 ms (  984%) @ 222 MHz
-memset (native)           :   41 ms ( 2615%) @ 222 MHz
-strcpy (native)           :   86 ms ( 1545%) @ 222 MHz
-memcpy (non-native)       :  115 ms (  689%) @ 222 MHz
-memset (non-native)       :   54 ms ( 1426%) @ 222 MHz
-strcpy (non-native)       :   61 ms ( 1508%) @ 222 MHz
-syscall, fast, no params  :   37 ms (  441%) @ 222 MHz
-syscall, fast, one param  :  118 ms (  206%) @ 222 MHz
-jalr                      :   80 ms (  284%) @ 222 MHz
-Overall performance index : 3681 ms (  685%) @ 222 MHz
+Simple loop               :  104 ms ( 1093%) @ 222 MHz
+read32                    :   63 ms ( 1927%) @ 222 MHz
+read16                    :   62 ms ( 1650%) @ 222 MHz
+read8                     :   75 ms ( 1500%) @ 222 MHz
+write32                   :   64 ms ( 1917%) @ 222 MHz
+write16                   :   65 ms ( 1480%) @ 222 MHz
+write8                    :   76 ms ( 1325%) @ 222 MHz
+Function call no params   :  442 ms (  241%) @ 222 MHz
+Function call with params :  295 ms (  462%) @ 222 MHz
+FPU add.s                 :  130 ms (  525%) @ 222 MHz
+FPU mul.s                 :  146 ms (  467%) @ 222 MHz
+LWC1                      :  116 ms ( 1047%) @ 222 MHz
+SWC1                      :   61 ms ( 2011%) @ 222 MHz
+memcpy (native)           :   89 ms (  973%) @ 222 MHz
+memset (native)           :   35 ms ( 3063%) @ 222 MHz
+strcpy (native)           :   90 ms ( 1511%) @ 222 MHz
+memcpy (non-native)       :  118 ms (  671%) @ 222 MHz
+memset (non-native)       :   58 ms ( 1328%) @ 222 MHz
+strcpy (non-native)       :   60 ms ( 1533%) @ 222 MHz
+syscall, fast, no params  :   49 ms (  407%) @ 222 MHz
+syscall, fast, one param  :  123 ms (  198%) @ 222 MHz
+jalr                      :   87 ms (  261%) @ 222 MHz
+Overall performance index : 2662 ms (  867%) @ 222 MHz
 ```
