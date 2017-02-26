@@ -284,8 +284,6 @@ In interpreter mode, I had an average of 5 ms to draw a frame.
 In "semi-static" recompilation, I had an average of 1 ms to draw a frame.
 In recompilation per instruction, I had an average of 1.2 ms to draw a frame (however, because npc is always a constant here, it may not be significant for general purpose since minifire demo has no indirect jump/call).
 
-Note that I'm not making register allocation (a work I will do in the optimizer later).
-
 In "semi-static" recompilation, with optimizer off, I had a code block of 763 bytes, which is a little lesser than twice the count of original instructions:
 ```
 jitasm:  A3FB07F0 - 763
