@@ -4,7 +4,7 @@ I must emphasize on one point: the other emulators are benchmarked with their dy
 
 The less (in ms) the overall performance index is, the best it is. 100% means same cycles as a true PSP at 222Mhz.   
 
-# PSPE4ALL (interpreter-like dynarec, version f2e985f) benchmark: #
+# PSPE4ALL (C++, interpreter-like dynarec, version f2e985f) benchmark: #
 ```
 Empty loop               :    84 ms ( 1083%) @ 222 MHz
 Empty loop               :    83 ms ( 1096%) @ 222 MHz
@@ -34,7 +34,7 @@ jalr                     :     8 ms ( 2838%) @ 222 MHz
 Overall performance index:  1515 ms ( 1523%) @ 222 MHz
 ```
 
-# JPCSP (64-bit, version bd345a4) benchmark: #
+# JPCSP (Java, 64-bit, version bd345a4) benchmark: #
 ```
 Empty loop               :   174 ms (  523%) @ 222 MHz
 Empty loop               :   230 ms (  396%) @ 222 MHz
@@ -64,7 +64,7 @@ jalr                     :    59 ms (  385%) @ 222 MHz
 Overall performance index:  3036 ms (  760%) @ 222 MHz
 ```
 
-# PPSSPP (64-bit, version 1.0.1) benchmark: #
+# PPSSPP (C++, 64-bit, version 1.0.1) benchmark: #
 ```
 Empty loop               :   461 ms (  197%) @ 222 MHz
 Empty loop               :   464 ms (  196%) @ 222 MHz
@@ -94,7 +94,7 @@ jalr                     :   139 ms (  163%) @ 222 MHz
 Overall performance index: 12521 ms (  184%) @ 222 MHz
 ```
 
-# JSPSPEMU (version unknown, 2015-05-05 08:58) benchmark: #
+# JSPSPEMU (Javascript, version unknown, 2015-05-05 08:58) benchmark: #
 ```
 Empty loop                :   90 ms ( 1011%) @ 222 MHz
 Empty loop                :   88 ms ( 1034%) @ 222 MHz
