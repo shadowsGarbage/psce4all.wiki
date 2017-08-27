@@ -2,7 +2,7 @@ A version of compilerPerf demo that just excludes VFPU tests was made so I can m
 
 I must emphasize on one point: the other emulators are benchmarked with their dynarec activated (they are on the fastest emulation) and they are supposed to emit host code on a guest basic block basis and not per guest instruction. On the other hand, I benchmarked PSPE4ALL using interpreter-like dynarec, which means a host basic block is emitted per guest instruction (and so this is the slowest emulation PSPE4ALL dynarec offers).
 
-The less the overall performance index is, the best it is.  
+The less (in ms) the overall performance index is, the best it is. 100% means same cycles as a true PSP at 222Mhz.   
 
 # PSPE4ALL (interpreter-like dynarec, version f2e985f) benchmark: #
 ```
