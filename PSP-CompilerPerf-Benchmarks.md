@@ -2,7 +2,9 @@ A version of compilerPerf demo that just excludes VFPU tests was made so I can m
 
 I must emphasize on one point: the other emulators are benchmarked with their dynarec activated (they are on the fastest emulation) and they are supposed to emit host code on a guest basic block basis and not per guest instruction. On the other hand, I benchmarked PSPE4ALL using interpreter-like dynarec, which means a host basic block is emitted per guest instruction (and so this is the slowest emulation PSPE4ALL dynarec offers).
 
-The less (in ms) the overall performance index is, the best it is. 100% means same cycles as a true PSP at 222Mhz.   
+The less (in ms) the overall performance index is, the best it is. 100% means same cycles as a true PSP at 222Mhz.
+
+**Special note about PPSSPP:** this emulator has a way to emulate which seems to add off-cpu execution so the number of MIPS instructions is closer to the original frequency (222 Mhz) so the result cannot be used for comparison as the maximum frequency you can set is 1000Mhz on PPSSPP.       
 
 # PSPE4ALL (C++, interpreter-like dynarec, version f2e985f) benchmark: #
 ```
