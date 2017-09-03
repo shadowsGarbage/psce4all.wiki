@@ -123,3 +123,35 @@ syscall, fast, one param  :  123 ms (  198%) @ 222 MHz
 jalr                      :   87 ms (  261%) @ 222 MHz
 Overall performance index : 2662 ms (  867%) @ 222 MHz
 ```
+
+Those benchmarks were done with Intel i7-4770K@3.69 Ghz.
+
+Now PSPE4ALL with Intel N4200@2.40 Ghz:
+```
+Empty loop               :   173 ms (  526%) @ 222 MHz
+Empty loop               :   131 ms (  695%) @ 222 MHz
+Empty loop               :   130 ms (  700%) @ 222 MHz
+Simple loop              :   211 ms (  539%) @ 222 MHz
+read32                   :   163 ms (  745%) @ 222 MHz
+read16                   :   161 ms (  635%) @ 222 MHz
+read8                    :   185 ms (  608%) @ 222 MHz
+write32                  :   180 ms (  682%) @ 222 MHz
+write16                  :   178 ms (  540%) @ 222 MHz
+write8                   :   206 ms (  489%) @ 222 MHz
+Function call no params  :   467 ms (  228%) @ 222 MHz
+Function call with params:   224 ms (  609%) @ 222 MHz
+FPU add.s                :   144 ms (  474%) @ 222 MHz
+FPU mul.s                :   160 ms (  426%) @ 222 MHz
+LWC1                     :   168 ms (  723%) @ 222 MHz
+SWC1                     :   202 ms (  607%) @ 222 MHz
+memcpy (native)          :   197 ms (  440%) @ 222 MHz
+memset (native)          :   147 ms (  729%) @ 222 MHz
+strcpy (native)          :   316 ms (  430%) @ 222 MHz
+memcpy (non-native)      :   196 ms (  404%) @ 222 MHz
+memset (non-native)      :   161 ms (  478%) @ 222 MHz
+strcpy (non-native)      :   213 ms (  432%) @ 222 MHz
+syscall, fast, no params :    55 ms (  296%) @ 222 MHz
+syscall, fast, one param :    68 ms (  357%) @ 222 MHz
+jalr                     :    50 ms (  454%) @ 222 MHz
+Overall performance index:  4486 ms (  514%) @ 222 MHz
+```
